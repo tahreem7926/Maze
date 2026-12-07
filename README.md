@@ -1,6 +1,13 @@
+<p align="center">
+  <img src="assets/banner.svg" width="100%" alt="Maze: Maze game you can solve by hand or watch solve itself with breadth-first search.">
+</p>
+
 # 🧩 Maze Game
 
 A maze navigation game built with Python's `turtle` graphics module. Play it manually with the arrow keys, or watch an automatic **Breadth-First Search (BFS)** algorithm solve the maze and animate the shortest path to the goal in real time.
+
+<!-- Screenshot: save one as assets/screenshot.png (suggested: a GIF of the BFS solver animating the path),
+     then replace this comment with: <p align="center"><img src="assets/screenshot.png" width="85%" alt="Maze screenshot"></p> -->
 
 ## ✨ Features
 
@@ -45,3 +52,7 @@ When the game window opens, a prompt will ask you to choose a mode: enter `P` to
 ## 📄 License
 
 Educational project
+
+---
+
+<p align="center"><sub>Part of the work at <a href="https://github.com/tahreem7926">github.com/tahreem7926</a></sub></p>
